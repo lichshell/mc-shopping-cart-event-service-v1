@@ -1,0 +1,10 @@
+org/lich/shopping/cart/pub/event/v1/web/ShoppingCartEventControllerTest.class
+org/lich/shopping/cart/pub/event/v1/producer/BatchCartProducerTest.class
+org/lich/shopping/cart/pub/event/v1/producer/ProducerPatternsIT.class
+org/lich/shopping/cart/pub/event/v1/producer/MicroBatchCartProducerTest.class
+org/lich/shopping/cart/pub/event/v1/producer/RealTimeCartProducerTest.class
+org/lich/shopping/cart/pub/event/v1/producer/TestFixtures.class
+org/lich/shopping/cart/pub/event/v1/producer/KafkaCartEventSenderTest.class
+org/lich/shopping/cart/pub/event/v1/producer/FakeCartEventSender.class
+org/lich/shopping/cart/pub/event/v1/producer/FakeCartEventSender$Sent.class
+org/lich/shopping/cart/pub/event/v1/producer/CartEventSchemaTest.class

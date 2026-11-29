@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CartEvent",
+  "description": "A shopping-cart domain event.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["eventId", "eventType", "cartId", "customerId", "items", "currency", "totalAmount", "occurredAt"],
+  "properties": {
+    "eventId": { "type": "string", "minLength": 1 },
+    "eventType": {
+      "type": "string",
+      "enum": ["CART_CREATED", "ITEM_ADDED", "ITEM_REMOVED", "CART_CHECKED_OUT", "CART_ABANDONED"]
+    },
+    "cartId": { "type": "string", "minLength": 1 },
+    "customerId": { "type": "string", "minLength": 1 },
+    "items": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/CartItem" }
+    },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "totalAmount": { "type": "number", "minimum": 0 },
+    "occurredAt": { "type": "string", "format": "date-time" }
+  },
+  "definitions": {
+    "CartItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sku", "name", "quantity", "unitPrice"],
+      "properties": {
+        "sku": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "quantity": { "type": "integer", "minimum": 1 },
+        "unitPrice": { "type": "number", "minimum": 0 }
+      }
+    }
+  }
+}

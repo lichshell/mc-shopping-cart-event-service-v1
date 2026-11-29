@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.lich.shopping.cart.pub.event.v1.producer.MicroBatchCartProducerTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.393 s -- in org.lich.shopping.cart.pub.event.v1.producer.MicroBatchCartProducerTest

@@ -1,10 +1,10 @@
 # Shopping cart event service v1
 
-> <u>Prerequisites</u> <br>
-KRaft cluster  contains 3 * controllers, 3 * brokers, 1 * Schema Registry and 1 and Kafka UI. 
+> <b>Prerequisites : </b> <br>
+KRaft cluster  contains 3 * controllers, 3 * brokers, 1 * Schema Registry and 1 * Kafka UI. 
 A target Spring Boot app uses kraft cluster.
 
-> <b>Shopping Cart Application</b> <br>
+> <b>Application : </b> <br>
 A Spring Boot app emits shopping cart events to a 3-broker KRaft cluster via three modes (real-time, 
 batch, micro-batch), each mode has a JSON Schema topic and a plain String topic.
 

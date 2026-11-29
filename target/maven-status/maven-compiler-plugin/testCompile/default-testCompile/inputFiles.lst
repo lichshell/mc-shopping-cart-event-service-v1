@@ -1,9 +1,0 @@
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/BatchCartProducerTest.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/CartEventSchemaTest.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/FakeCartEventSender.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/KafkaCartEventSenderTest.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/MicroBatchCartProducerTest.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/ProducerPatternsIT.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/RealTimeCartProducerTest.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/producer/TestFixtures.java
-/Users/linu/Gitrepos/lich-repos/lichshell/mc-shopping-cart-event-service-v1/src/test/java/org/lich/shopping/cart/pub/event/v1/web/ShoppingCartEventControllerTest.java

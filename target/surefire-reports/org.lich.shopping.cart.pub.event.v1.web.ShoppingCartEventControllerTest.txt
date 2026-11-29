@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: org.lich.shopping.cart.pub.event.v1.web.ShoppingCartEventControllerTest
--------------------------------------------------------------------------------
-Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.572 s -- in org.lich.shopping.cart.pub.event.v1.web.ShoppingCartEventControllerTest

@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: org.lich.shopping.cart.pub.event.v1.producer.ProducerPatternsIT
--------------------------------------------------------------------------------
-Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.92 s -- in org.lich.shopping.cart.pub.event.v1.producer.ProducerPatternsIT
